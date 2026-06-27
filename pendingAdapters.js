@@ -4,7 +4,7 @@
  * Şimdilik MOCK_MODE=true ise demo veri döndürürler.
  */
 const BaseAdapter = require('./baseAdapter');
-const { makeEvent, makeOffer } = require('../schema');
+const { makeEvent, makeOffer } = require('./schema');
 
 const MOCK = process.env.MOCK_MODE === 'true';
 
